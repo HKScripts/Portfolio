@@ -1,2 +1,3 @@
 # Porfolio
-view my portfoli
+View my Portfolio
+
